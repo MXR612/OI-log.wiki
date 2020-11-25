@@ -1,1 +1,1 @@
-Welcome to the OI wiki!
+Welcome to the OI-log wiki!
